@@ -1,0 +1,38 @@
+ 
+ FDR_2_SEL_751A                           Date: 03/12/2026   Time: 14:54:03.664
+ FDR_2_SEL_751A                           Time Source: Internal
+ 
+ Serial No = 3133150073      FID = SEL-751A-R419-V0-Z011003-D20131025
+ CID = 79CC
+ 
+ #      DATE         TIME               ELEMENT              STATE
+ 1   03/12/2026  14:53:51.362   SV06                      Deasserted
+ 2   03/12/2026  14:53:51.354   SV01                      Deasserted
+ 3   03/12/2026  14:53:51.141   SV06                      Asserted
+ 4   03/12/2026  14:53:51.133   SV01                      Asserted
+ 5   03/12/2026  14:53:50.737   SV06                      Deasserted
+ 6   03/12/2026  14:53:50.733   SV01                      Deasserted
+ 7   03/12/2026  14:53:50.499   SV06                      Asserted
+ 8   03/12/2026  14:53:50.495   SV01                      Asserted
+ 9   03/12/2026  14:53:50.041   SV06                      Deasserted
+ 10  03/12/2026  14:53:50.032   SV01                      Deasserted
+ 11  03/12/2026  14:53:49.820   SV06                      Asserted
+ 12  03/12/2026  14:53:49.811   SV01                      Asserted
+ 13  03/12/2026  14:53:49.424   SV06                      Deasserted
+ 14  03/12/2026  14:53:49.415   SV01                      Deasserted
+ 15  03/12/2026  14:53:49.182   SV06                      Asserted
+ 16  03/12/2026  14:53:49.174   SV01                      Asserted
+ 17  03/12/2026  14:53:48.657   SV06                      Deasserted
+ 18  03/12/2026  14:53:48.653   SV01                      Deasserted
+ 19  03/12/2026  14:53:48.398   SV06                      Asserted
+ 20  03/12/2026  14:53:48.394   SV01                      Asserted
+ 21  03/12/2026  14:53:47.840   SV06                      Deasserted
+ 22  03/12/2026  14:53:47.832   SV01                      Deasserted
+ 23  03/12/2026  14:53:47.582   SV06                      Asserted
+ 24  03/12/2026  14:53:47.573   SV01                      Asserted
+ 25  03/12/2026  14:53:47.140   SV06                      Deasserted
+ 26  03/12/2026  14:53:47.131   SV01                      Deasserted
+ 27  03/12/2026  14:53:46.823   SV06                      Asserted
+ 28  03/12/2026  14:53:46.815   SV01                      Asserted
+ 29  03/12/2026  14:53:46.277   SV06                      Deasserted
+ 30  03/12/2026  14:53:46.273   SV01                      Deasserted
