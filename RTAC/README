@@ -1,1 +1,4 @@
 This folder contains all files relevant to RTAC hardware.
+SCD_COPY: Microgrid SCD file
+scl file creation: scd file for simulating IEC-61850 in lab
+SERTest.txt: Results of lab test on collision between Modbus and IEC-61850
